@@ -8,32 +8,6 @@
 #fixed img {
     width: 100%;
 }
-/* 
-/* ✿ marquee del header ✿ */
-.marquee {
-    overflow: hidden;
-    background-color: #fff0f5;
-    border-top: 2px dashed #fd6e8d;
-    border-bottom: 2px dashed #fd6e8d;
-    padding: 4px 0;
-}
-
-.marquee-inner {
-    display: flex;
-    width: max-content;
-    animation: marquee 18s linear infinite;
-
-    font-family: "Comic Neue";
-    font-weight: bold;
-    font-size: 14px;
-    color: #c71585;
-    white-space: nowrap;
-}
-
-@keyframes marquee {
-    from { transform: translateX(0); }
-    to   { transform: translateX(-50%); }
-} */
 
 .innerthirds {
     color: #c71585;
@@ -64,7 +38,7 @@
     /* margin-bottom: 45px; */
 }
 
-/* style dvd player B) */
+
 .dvdbox {
     position: relative;
     overflow: hidden;
@@ -94,6 +68,7 @@
     to   { transform: translateY(110px); }
 }
 
+
 .bounce{
     animation-name: bounce;
     animation-duration: 5s;
@@ -102,17 +77,17 @@
     animation-play-state: running;
 }
 
-
 .welcometext{
 
     font-family: "Comic Neue";
     font-weight: bold;
     font-style: normal;
-    /* clamp perquè no es talli en pantalles petites :p */
+
     font-size: clamp(32px, 7vw, 72px);
 
     white-space: nowrap;
     text-align: center;
+
     margin: 0;
     line-height: 1.1;
 
